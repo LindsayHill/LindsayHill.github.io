@@ -6,7 +6,7 @@ title: Check Point - Don't Use the 'Install On' Column
 categories:
 - Security
 tags:
-- Check Point
+- check point
 ---
 
 I got caught out by Check Point's "Install On" column recently. Most people don't need this setting any more, but it's still there for legacy reasons. Time to re-evaluate.

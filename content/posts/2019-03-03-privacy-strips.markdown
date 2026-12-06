@@ -6,7 +6,7 @@ title: Replacement Strips for Screen Privacy Filter
 categories:
 - Worklife
 tags:
-- Worklife
+- worklife
 ---
 
 I use a [Privacy Filter](https://www.amazon.com/gp/product/B00BIDDBRC/ref=ppx_od_dt_b_asin_title_s00?ie=UTF8&psc=1) on my laptop screen when traveling. I'm doing a bit of time on planes these days, and it makes a big difference. Most of my code is [Open Source](https://github.com/LindsayHill), but other content is proprietary. High chance of competitors being on the same plane as me, so better to make it harder for others to see.

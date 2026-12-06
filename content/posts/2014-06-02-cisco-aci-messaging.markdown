@@ -6,9 +6,9 @@ title: Is Cisco Struggling with Their ACI Messaging?
 categories:
 - Opinion
 tags:
-- ACI
+- aci
 - cisco
-- SDN
+- sdn
 ---
 
 Cisco ACI represents a significant shift in the way we approach networking. This sort of shift will need massive customer education to explain their new vision. I'm getting the impression that Cisco is frustrated that their new messaging is not well-understood, and they feel that public perception is wrong, particularly in regards to NSX. Cisco seems to be blaming customers and analysts for this - should they instead be looking at themselves?

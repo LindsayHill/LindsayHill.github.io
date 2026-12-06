@@ -1,12 +1,23 @@
-{{ define "main" }}
-<div class="row listrecent">
+{{- /* /tags.html: every term with its post count, linking to the term's page.
+       Each item keeps the old Jekyll anchor id(s) (e.g. #HP-IMC) so old links still land on it.
+       Names differing only in case ("Ansible"/"ansible") share one term page, so they're grouped. */ -}}
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+{{- $groups := dict }}
 {{- range partial "term-groups.html" "tags" }}
-<div class="section-title col-md-12 mt-4">
-<h2 id="{{ partial "anchor.html" .name }}">Tag <span class="text-capitalize">{{ .name | safeHTML }}</span></h2>
-</div>
-{{- range .pages }}
-{{ partial "postbox.html" . }}
+  {{- $k := lower .name }}
+  {{- $groups = merge $groups (dict $k ((index $groups $k | default slice) | append .name)) }}
 {{- end }}
+<ul class="terms-tags">
+  {{- range $k, $names := $groups }}{{/* keys are lowercased names, as in site.Taxonomies */}}
+  {{- with (index site.Taxonomies.tags $k).Page }}
+  <li id="{{ partial "anchor.html" (index $names 0) }}">
+    {{- range after 1 $names }}<span id="{{ partial "anchor.html" . }}"></span>{{ end }}
+    <a href="{{ .RelPermalink }}">{{ index $names 0 | safeHTML }} <sup><strong><sup>{{ len .Pages }}</sup></strong></sup></a>
+  </li>
+  {{- end }}
+  {{- end }}
+</ul>
 {{- end }}
-</div>
-{{ end }}

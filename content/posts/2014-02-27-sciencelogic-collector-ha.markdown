@@ -6,7 +6,7 @@ title: ScienceLogic - Collector and UI HA
 categories:
 - ScienceLogic
 tags:
-- HA
+- ha
 - sciencelogic
 ---
 

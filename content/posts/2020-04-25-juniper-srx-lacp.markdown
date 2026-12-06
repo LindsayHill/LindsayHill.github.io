@@ -4,9 +4,9 @@ date: 2020-04-25
 slug: juniper-srx-lacp
 title: Juniper Branch SRX LACP Weirdness
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 [Juniper SRX 300 Series](https://www.juniper.net/us/en/products-services/security/srx-series/srx300/) firewalls may stop forwarding traffic in some situations. The firewall says it is forwarding the traffic, but it doesn't work. Monitoring traffic looks OK, ARP entries are present, but traffic never gets to the destination, until you clear ARP. Turns out the problem comes from using LACP with fast timers and active mode. Luckily the fix is simple.

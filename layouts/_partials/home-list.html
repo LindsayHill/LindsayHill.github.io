@@ -1,0 +1,24 @@
+{{- /* Arg: dict "page" (current page) "n" (1-based page number). Home page N, paginated at Jekyll's /pageN/ URLs rather than Hugo's /page/N/ */ -}}
+{{- $n := int .n -}}
+{{- $per := site.Params.paginate -}}
+{{- $posts := partialCached "posts.html" "posts" -}}
+{{- $total := int (math.Ceil (div (float (len $posts)) $per)) -}}
+
+{{- if eq $n 1 }}{{ partial "home_info.html" .page }}{{ end }}
+
+{{- range first $per (after (mul (sub $n 1) $per) $posts) }}
+{{ partial "post-entry.html" . }}
+{{- end }}
+
+{{- if gt $total 1 }}
+<footer class="page-footer">
+  <nav class="pagination">
+    {{- if gt $n 1 }}
+    <a class="prev" href="{{ partial "page-url.html" (sub $n 1) }}">«&nbsp;{{ i18n "prev_page" }}&nbsp;{{ sub $n 1 }}/{{ $total }}</a>
+    {{- end }}
+    {{- if lt $n $total }}
+    <a class="next" href="{{ partial "page-url.html" (add $n 1) }}">{{ i18n "next_page" }}&nbsp;{{ add $n 1 }}/{{ $total }}&nbsp;»</a>
+    {{- end }}
+  </nav>
+</footer>
+{{- end }}

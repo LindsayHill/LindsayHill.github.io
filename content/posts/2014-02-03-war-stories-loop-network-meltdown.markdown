@@ -4,7 +4,7 @@ date: 2014-02-03 18:00:21+00:00
 slug: war-stories-loop-network-meltdown
 title: 'War Stories: Loops that Permanently Broke the Network'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 series: 'War Stories'
 tags:
 - war stories

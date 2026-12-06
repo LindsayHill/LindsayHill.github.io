@@ -7,7 +7,7 @@ categories:
 - Security
 series: 'War Stories'
 tags:
-- Check Point
+- check point
 - war stories
 ---
 

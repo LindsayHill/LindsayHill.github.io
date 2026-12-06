@@ -6,7 +6,7 @@ title: Brocade VDX SNMP Changes
 categories:
 - NMS
 tags:
-- Brocade
+- brocade
 - snmp
 ---
 

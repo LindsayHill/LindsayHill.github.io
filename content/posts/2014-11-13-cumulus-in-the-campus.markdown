@@ -4,10 +4,10 @@ date: 2014-11-13 18:00:23+00:00
 slug: cumulus-in-the-campus
 title: Cumulus in the Campus?
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Cumulus
-- SDN
+- cumulus
+- sdn
 ---
 
 Recently I've been idly speculating about how campus networking could be shaken up, with different cost and management models. A few recent podcasts have inspired some thoughts on how [Cumulus Networks](http://www.cumulusnetworks.com/) might fit into this.

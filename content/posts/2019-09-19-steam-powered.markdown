@@ -6,8 +6,8 @@ title: New Role with Valve
 categories:
 - Worklife
 tags:
-- Worklife
-- Career
+- worklife
+- career
 ---
 
 I have started a new role as a Network Engineer with [Valve Corporation](https://www.valvesoftware.com/). My period of unemployment was short-lived, and I am gainfully employed once more.

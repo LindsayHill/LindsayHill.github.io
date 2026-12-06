@@ -7,7 +7,7 @@ categories:
 - HP IMC
 series: 'IMC Compliance'
 tags:
-- Compliance
+- compliance
 - imc
 ---
 

@@ -4,7 +4,7 @@ date: 2014-07-29 07:35:25+00:00
 slug: hp2910al-memory-leak-with-w-15-14-0007
 title: HP2910al - Memory Leak with W.15.14.0007?
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
 ---

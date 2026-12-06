@@ -4,9 +4,9 @@ date: 2015-09-14 04:53:52+00:00
 slug: ipv6-based-wi-fi-hotspots
 title: IPv6-based Wi-Fi Hotspots
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 ---
 
 Apple’s 2015 WWDC event included a [great session](https://developer.apple.com/videos/wwdc/2015/?id=719) on IPv6 & TCP changes coming with iOS 9. There is a related post to the IETF v6ops mailing list [here](https://www.ietf.org/mail-archive/web/v6ops/current/msg22275.html). The new IPv6 hotspot is very interesting to me. These are my notes on how hotspot functionality can work with IPv6, and no NAT.

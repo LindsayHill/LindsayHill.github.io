@@ -7,7 +7,7 @@ categories:
 - HP IMC
 tags:
 - imc
-- NMS
+- nms
 - upgrades
 ---
 

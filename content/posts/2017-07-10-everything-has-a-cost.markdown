@@ -6,7 +6,7 @@ title: 'Everything Has a Cost'
 categories:
 - Opinion
 tags:
-- Worklife
+- worklife
 ---
 
 Everything comes at a cost: steak dinners & pre-sales engineering has to get paid for somehow. That should be obvious to most. Feature requests also come at a cost, both upfront, and ongoing. Those ongoing costs are not always understood.

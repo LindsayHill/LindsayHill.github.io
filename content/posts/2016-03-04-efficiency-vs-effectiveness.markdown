@@ -6,7 +6,7 @@ title: Efficiency vs Effectiveness
 categories:
 - Opinion
 tags:
-- SDN
+- sdn
 ---
 
 I’ve been wondering about how we’re approaching networking change. We know we need to make things better. Are we changing the ‘right’ things? I’ve got a feeling that we’re not, but I suspect that we’re too constrained by higher-order systems.

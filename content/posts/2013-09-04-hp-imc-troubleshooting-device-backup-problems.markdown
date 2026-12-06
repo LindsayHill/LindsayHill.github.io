@@ -8,8 +8,8 @@ categories:
 tags:
 - backups
 - imc
-- SSH
-- Telnet
+- ssh
+- telnet
 ---
 
 HP IMC is great at backing up your switch configurations, but it can be very frustrating when it doesn't work. Here's a list of steps I go through when debugging device backups:

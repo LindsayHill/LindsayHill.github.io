@@ -6,7 +6,7 @@ title: 'CloudFlare: That Was Easy'
 categories:
 - Security
 tags:
-- IPv6
+- ipv6
 ---
 
 I switched this blog over to using [CloudFlare](http://www.cloudflare.com/) a few days ago. It's all been pretty painless, and I highly recommend it to others.

@@ -4,9 +4,9 @@ date: 2014-03-10 01:37:26+00:00
 slug: dell-fabric-manager
 title: Dell Fabric Manager & The Future for CCIEs
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
+- nfd
 ---
 
 [Network Field Day 7](http://techfieldday.com/event/nfd7/) had many interesting presentations and discussions. I'm still working through them all, but one from [Dell](http://www.dell.com/) caught my eye, where they declared that CCIEs were no longer required. They were slightly exaggerating their case for impact, but there is some substance to it - we shouldn't need CCIEs to generate basic network configurations for standard networks.

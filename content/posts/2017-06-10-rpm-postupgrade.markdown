@@ -6,8 +6,8 @@ title: 'RPM Post-Upgrade Scripts'
 categories:
 - Open Source
 tags:
-- Linux
-- RPM
+- linux
+- rpm
 ---
 
 Something different today: Here's something I learnt about RPM package management, and post-upgrade scripts. It turns out that they don't work the way I thought they did. Post-uninstall commands are called on both uninstall and upgrade. For my own reference as much as anyone's here some info about it, and how to deal with it.

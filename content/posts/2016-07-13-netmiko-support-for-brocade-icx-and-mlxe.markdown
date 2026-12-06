@@ -6,7 +6,7 @@ title: netmiko support for Brocade ICX and MLXe
 categories:
 - NMS
 tags:
-- Brocade
+- brocade
 ---
 
 netmiko is a "Multi-vendor library to simplify Paramiko SSH connections to network devices," written by [Kirk Byers](https://twitter.com/kirkbyers). It doesn't solve all of your pain with dealing with CLI-only network devices, but it tries to at least take away the low-level hassle of setting up a connection, and handling variations with things like enable mode, line-breaks, etc.

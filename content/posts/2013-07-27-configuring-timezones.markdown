@@ -6,10 +6,10 @@ title: Configuring Timezones on IOS, ProVision and Comware
 categories:
 - NMS
 tags:
-- Comware
-- IOS
+- comware
+- ios
 - logs
-- NTP
+- ntp
 - procurve
 ---
 

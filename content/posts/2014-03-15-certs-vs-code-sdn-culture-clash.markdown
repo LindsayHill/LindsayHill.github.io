@@ -7,7 +7,7 @@ categories:
 - Opinion
 tags:
 - certs
-- SDN
+- sdn
 ---
 
 SDN career certifications are starting to emerge. Network engineers are well-used to certifications, and use them as a badge of marking progress. But developers prefer to focus on code, not passing tests. This will be just another way that the different cultures rub up against each other as we change the way our networks work.

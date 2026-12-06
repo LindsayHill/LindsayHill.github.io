@@ -4,9 +4,9 @@ date: 2017-05-21
 slug: ipv6-trends
 title: IPv6 Trends, SixXS Sunset and Project Planning
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 ---
 
 Native IPv6 availability continues to increase, leading to the sunset of SixXS services. But it looks like we don't like starting any major IPv6 rollouts around Christmas/New Years, but instead start going into production from April onwards.

@@ -6,7 +6,7 @@ title: CCIE Renewed - Exam 400-101
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 ---
 
 The problem with obtaining certifications is that you need to renew them. CCIE is no different - I first [passed the lab](/ccie-success/) in September 2012, and I was overdue for renewing it. I'm pleased to report that I have now done that, and it is now current until September 2016. Here's some of my impressions of the 400-101 exam.

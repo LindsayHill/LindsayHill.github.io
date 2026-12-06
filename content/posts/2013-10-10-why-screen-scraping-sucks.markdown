@@ -6,8 +6,8 @@ title: Why Screen Scraping Sucks
 categories:
 - Opinion
 tags:
-- Avaya
-- SDN
+- avaya
+- sdn
 ---
 
 There's a lot of over-blown talk these days about APIs. Everyone wants one, everyone's promising one. You might ask: "What's the difference between using an API to put a port in a specific VLAN, and just scripting the equivalent CLI commands?" Here's a couple of examples I've come across recently which show why screen-scraping (i.e. CLI scripting) sucks.

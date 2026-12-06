@@ -6,9 +6,9 @@ title: Using Telegraf, InfluxDB and Grafana to Monitor Network Statistics
 categories:
 - NMS
 tags:
-- Grafana
-- InfluxDB
-- Telegraf
+- grafana
+- influxdb
+- telegraf
 - snmp
 ---
 

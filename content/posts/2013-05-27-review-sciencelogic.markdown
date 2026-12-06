@@ -6,7 +6,7 @@ title: 'Review: ScienceLogic'
 categories:
 - NMS
 tags:
-- NMS
+- nms
 - sciencelogic
 ---
 

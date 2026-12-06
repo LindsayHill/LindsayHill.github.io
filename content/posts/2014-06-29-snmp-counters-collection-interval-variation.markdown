@@ -6,7 +6,7 @@ title: SNMP Counters - Collection Interval Variation
 categories:
 - NMS
 tags:
-- NMS
+- nms
 - snmp
 ---
 

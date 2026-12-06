@@ -6,7 +6,7 @@ title: Using Paramiko/Python with FortiMail
 categories:
 - ScienceLogic
 tags:
-- Python
+- python
 - sciencelogic
 ---
 

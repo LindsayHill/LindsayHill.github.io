@@ -8,7 +8,7 @@ categories:
 tags:
 - opinion
 - rant
-- SDN
+- sdn
 ---
 
 Can we broadly separate Networking into Pioneers, Settlers, and Town Planners? I've been thinking about how to apply Simon Wardley's PST model to networking. This leads to thinking about how we can encourage networking evolution. The model needs a lot of fleshing out, but I'm interested in what others think.

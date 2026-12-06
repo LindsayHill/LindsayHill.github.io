@@ -4,10 +4,10 @@ date: 2014-01-19 06:41:17+00:00
 slug: hp-sdn-app-store-might-work
 title: The HP SDN APP Store - It Might Just Work
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
-- SDN
+- sdn
 ---
 
 HP has been laying out their SDN vision over the last few months. They want to develop a [complete SDN ecosystem](http://h17007.www1.hp.com/us/en/networking/solutions/technology/sdn/#tab=TAB1), including an Open Standards-based network that can integrate with common overlay models, development resources to help 3rd parties to develop applications, test & validation tools, right through to an "App Store" that will deliver applications to end-users.

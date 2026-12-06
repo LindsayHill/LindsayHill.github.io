@@ -4,10 +4,10 @@ date: 2015-01-24 02:55:47+00:00
 slug: nfd9-prep-sd-wan
 title: 'NFD9 Prep: SD-WAN'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
-- SDN
+- nfd
+- sdn
 ---
 
 Software Defined WAN, or SD-WAN, looks to be a theme of [Network Field Day 9](http://techfieldday.com/events/nfd9), with presenters such as [CloudGenix](http://www.cloudgenix.com/) and [VeloCloud](http://www.velocloud.com/) showing us their offerings. At first glance, SD-WAN sounds pretty compelling. Who wouldn't want to slash their WAN OpEx? How do these solutions work, and do they have legs? I'm hoping to find out.

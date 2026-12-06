@@ -6,7 +6,7 @@ title: Ansible - Don't be Afraid of a Little Python
 categories:
 - Automation
 tags:
-- Ansible
+- ansible
 - opinion
 ---
 

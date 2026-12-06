@@ -6,7 +6,7 @@ title: CCIE R&S v5 Rumours and Speculation
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - cisco
 - study
 ---

@@ -4,10 +4,10 @@ date: 2015-02-19 19:30:32+00:00
 slug: nfd9-cumulus-networks
 title: 'NFD9: Cumulus Networks'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
-- SDN
+- nfd
+- sdn
 ---
 
 Cumulus Networks gave a great presentation at [Network Field Day 9](http://techfieldday.com/event/nfd9). They presented their vision of how they’re working to improve networking. But they were also clear about what they don’t do, and where they will instead enable others.

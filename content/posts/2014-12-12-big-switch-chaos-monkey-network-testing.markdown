@@ -4,10 +4,10 @@ date: 2014-12-12 08:45:28+00:00
 slug: big-switch-chaos-monkey-network-testing
 title: Big Switch Chaos Monkey Network Testing
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
-- SDN
+- nfd
+- sdn
 ---
 
 Whenever you build a complex system, you need to test that it works as expected, including properly handling failures. It's easy enough to do simple component failure testing, but harder to do rapid automated failure tests. [Big Switch](http://www.bigswitch.com/) is showing that it can be done though. Hopefully we can keep improving our testing to pick up some more of the software failures.

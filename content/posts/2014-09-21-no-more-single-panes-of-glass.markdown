@@ -6,8 +6,8 @@ title: No More Single Panes of Glass
 categories:
 - Opinion
 tags:
-- NFD
-- TFD
+- nfd
+- tfd
 ---
 
 The term “Single Pane of Glass” became something of a running joke during [Network Field Day 8](http://www.techfieldday.com/events/nfd8). The term has become over-used & abused, and it’s time we stopped using it. Time to find better terminology.

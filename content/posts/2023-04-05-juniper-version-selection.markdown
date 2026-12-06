@@ -1,11 +1,11 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2023-04-05T20:00:00-07:00"
 slug: juniper-version-selection
 tags:
-- Juniper
+- juniper
 title: Juniper Version Selection
 ---
 

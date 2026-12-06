@@ -4,11 +4,11 @@ date: 2014-02-17 19:45:11+00:00
 slug: hp-vsr-portal-redirection
 title: HP VSR Portal Redirection
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
 - imc
-- VSR
+- vsr
 ---
 
 When implementing HP IMC UAM, you may need to redirect users to the IMC webserver, for device registration & configuration, and obtaining user 802.1x certificates. One method of doing this is to put users into an initial "Registration" VLAN, and configure an HP Comware device to redirect all web traffic. Here's how to do it using HP's VSR Virtual Router.

@@ -6,8 +6,8 @@ title: 'News at Last: It''s Extreme'
 categories:
 - Worklife
 tags:
-- Brocade
-- Extreme
+- brocade
+- extreme
 ---
 
 We have news at last: [Extreme Networks](https://www.extremenetworks.com) is [acquiring Brocade's Data Center Networking business](http://newsroom.brocade.com/manual-releases/2017/extreme-networks-to-acquire-brocade%E2%80%99s-data-center#.WOAdLI6jmRs). This includes the SLX, VDX and MLXe routing and switching product lines, [Network Visibility and Analytics](http://www.brocade.com/en/products-services/envision-fabric-network-visibility-analytics.html) products, and most importantly, my team: [StackStorm](https://www.stackstorm.com).

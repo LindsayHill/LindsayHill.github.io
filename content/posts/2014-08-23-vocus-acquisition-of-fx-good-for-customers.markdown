@@ -6,9 +6,9 @@ title: 'Vocus Acquisition of FX: Good for Customers?'
 categories:
 - Opinion
 tags:
-- FX
-- ISP
-- Vocus
+- fx
+- isp
+- vocus
 ---
 
 Consolidation is happening in the New Zealand wholesale ISP market, with Vocus acquiring FX. Consolidation can lead to less competition, or it can strengthen it, by making players stronger and more viable. This acquisition should strengthen the market, and hopefully open up new service offerings.

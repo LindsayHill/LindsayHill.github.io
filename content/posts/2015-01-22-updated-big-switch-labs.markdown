@@ -4,11 +4,11 @@ date: 2015-01-22 08:07:02+00:00
 slug: updated-big-switch-labs
 title: Updated Big Switch Labs
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Big Switch
-- NFD
-- SDN
+- big switch
+- nfd
+- sdn
 ---
 
 Just a quick note to say that Big Switch have updated their demo lab system. This is an entirely virtual lab environment that simulates a Big Switch network. You can try out both Big Cloud Fabric and Big Tap Monitoring Fabric.

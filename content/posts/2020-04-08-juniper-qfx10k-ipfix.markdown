@@ -4,9 +4,9 @@ date: 2020-04-08
 slug: juniper-qfx10k-ipfix
 title: Juniper QFX10K IPFIX Gotchas
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 IPFIX is problematic on the Juniper [QFX10K](https://www.juniper.net/us/en/products-services/switching/qfx-series/qfx10002/) switches. Documentation is sparse, and doesn't have a complete configuration. Behavior changes between versions in undocumented ways. Here's a couple of things I noticed when upgrading from Junos 17.3 to 17.4. These also apply if you are running 18.4 code. I hit more problems with 18.4, and ended up rolling back to 17.4.

@@ -4,10 +4,10 @@ date: 2014-03-29 23:38:18+00:00
 slug: ios-xr-stuck-snmp-and-sdn
 title: 'IOS-XR: Stuck between SNMP and SDN'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - cisco
-- onePK
+- onepk
 - snmp
 ---
 

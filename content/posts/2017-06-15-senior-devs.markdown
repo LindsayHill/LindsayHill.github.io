@@ -6,8 +6,8 @@ title: 'The Difference Between Proper Devs and Me'
 categories:
 - Open Source
 tags:
-- Coding
-- GitHub
+- coding
+- github
 ---
 
 I spend a lot of time poking around with code, and I can figure out most integration challenges, and simple code fixes. But I do not call myself a developer. I know, we can argue about what constitutes a developer, but I don't really want to get into that. I'd just like to highlight something that showed the difference between the futzing about that I do, and the way a senior developer thinks about problems.

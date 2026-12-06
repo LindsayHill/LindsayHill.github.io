@@ -7,7 +7,7 @@ categories:
 - NMS
 tags:
 - cisco
-- Comware
+- comware
 - procurve
 ---
 

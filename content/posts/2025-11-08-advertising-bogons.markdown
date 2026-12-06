@@ -1,7 +1,7 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2025-11-08T16:00:00-07:00"
 slug: advertising-bogons
 tags:

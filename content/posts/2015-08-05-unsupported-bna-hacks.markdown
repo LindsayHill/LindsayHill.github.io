@@ -6,8 +6,8 @@ title: Unsupported BNA Hacks
 categories:
 - NMS
 tags:
-- BNA
-- Brocade
+- bna
+- brocade
 ---
 
 Here's a couple of quick hacks for working with [Brocade Network Advisor](http://www.brocade.com/en/products-services/network-management/brocade-network-advisor.html). It's unsupported, but you can run BNA on Ubuntu. You can also suppress the client-side JRE version mismatch warning.

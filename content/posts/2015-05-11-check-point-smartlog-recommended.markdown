@@ -6,7 +6,7 @@ title: Check Point SmartLog - Recommended
 categories:
 - Security
 tags:
-- Check Point
+- check point
 ---
 
 _Trigger warning for Check Point haters: I'm about to say nice things about Check Point._

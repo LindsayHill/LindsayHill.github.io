@@ -4,7 +4,7 @@ date: 2014-11-16 17:00:59+00:00
 slug: war-stories-cursed-vlans
 title: 'War Stories: Cursed VLANs'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 series: 'War Stories'
 tags:
 - switching

@@ -6,7 +6,7 @@ title: Netlify Migration
 categories:
 - Blog
 tags:
-- Blog
+- blog
 ---
 
 This blog is now hosted via [Netlify](https://www.netlify.com), rather than [GitHub Pages](https://pages.github.com). It is still built using [Jekyll](https://jekyllrb.com), but I updated the theme to [Mediumish](https://github.com/wowthemesnet/mediumish-theme-jekyll/).

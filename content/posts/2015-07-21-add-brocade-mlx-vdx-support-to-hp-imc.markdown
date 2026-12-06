@@ -6,7 +6,7 @@ title: Add Brocade MLX & VDX Support to HP IMC
 categories:
 - HP IMC
 tags:
-- Brocade
+- brocade
 - hp
 - imc
 ---

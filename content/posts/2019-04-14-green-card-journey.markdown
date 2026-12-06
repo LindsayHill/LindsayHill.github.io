@@ -6,7 +6,7 @@ title: Our Green Card Journey
 categories:
 - Worklife
 tags:
-- Worklife
+- worklife
 ---
 
 We are now Lawful Permanent Residents of the United States - aka Green Card Holders. It took a few years to get to this point. Here's our timeline, why we did it, what it means for us, and what next.

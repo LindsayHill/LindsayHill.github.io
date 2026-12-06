@@ -6,9 +6,9 @@ title: ThousandEyes - NOC for the Internet?
 categories:
 - NMS
 tags:
-- NFD
-- TFD
-- ThousandEyes
+- nfd
+- tfd
+- thousandeyes
 ---
 
 [ThousandEyes](http://www.thousandeyes.com/) is a network monitoring company that provides application performance visibility across the Internet. They don't just show how an application is performing, but can identify where across the Internet issues are occurring. Ethan Banks has written up some of the [use cases](http://ethancbanks.com/2014/09/18/thousandeyes-network-monitoring-use-cases/). Recently I realised I could start thinking of them as a "[NOC](https://en.wikipedia.org/wiki/Network_operations_center) for the Internet."

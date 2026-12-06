@@ -8,7 +8,7 @@ categories:
 tags:
 - hp
 - imc
-- NMS
+- nms
 ---
 
 Recently I was involved in a discussion on [HP's IMC Forum](https://community.hpe.com/t5/IMC/bd-p/network-management-a-series-forum), where MohammadH [needed help with IMC](https://community.hpe.com/t5/IMC/Help-with-IMC/m-p/5952971). One of the problems he had was switch backups not working properly. It can be a bit of a chore tracking down the source of the problem, but the best place to start is usually `<IMC install dir>\server\conf\log\imccfgbakdm.<current_date>.log.`

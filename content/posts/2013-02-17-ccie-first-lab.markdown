@@ -6,7 +6,7 @@ title: CCIE - First Lab Attempt Experience
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - study
 ---
 

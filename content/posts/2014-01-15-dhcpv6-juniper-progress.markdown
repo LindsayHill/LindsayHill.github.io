@@ -4,9 +4,9 @@ date: 2014-01-15 03:44:29+00:00
 slug: dhcpv6-juniper-progress
 title: DHCPv6 on Juniper SRX-110 - Progress
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 - juniper
 ---
 

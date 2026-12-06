@@ -7,7 +7,7 @@ categories:
 - NMS
 tags:
 - cisco
-- NMS
+- nms
 ---
 
 Recently I've been thinking about [Cisco Prime Infrastructure](http://www.cisco.com/en/US/products/ps12239/index.html), and Cisco's continued resistance to supporting non-Cisco equipment. I've been wondering if this is good for Cisco, and if they should face reality, and add support for non-Cisco devices.

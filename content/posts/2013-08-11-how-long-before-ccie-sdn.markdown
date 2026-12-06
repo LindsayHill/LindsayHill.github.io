@@ -6,9 +6,9 @@ title: How Long Before CCIE SDN?
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - certification
-- SDN
+- sdn
 ---
 
 Cisco made some announcements about SDN certifications at Cisco Live US, in June this year. These didn't seem to get a lot of attention at the time, perhaps due to little detail being available. A few more things have started to come out, but it's still not full released. What might these SDN certifications be like, and will they be in demand?

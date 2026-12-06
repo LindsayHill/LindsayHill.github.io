@@ -7,7 +7,7 @@ categories:
 - Opinion
 tags:
 - sales
-- SolarWinds
+- solarwinds
 ---
 
 When talking about "Open" in the context of technology, most people think about Open Source, Open APIs, Open documentation, etc. But there's another facet too: being open about where your business is going, what it's thinking about, and what it's **not** going to do. Open Roadmaps, if you like. Some businesses are remarkably open, others won't even tell you what's happening next week.

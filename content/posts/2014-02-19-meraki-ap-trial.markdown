@@ -4,7 +4,7 @@ date: 2014-02-19 19:00:37+00:00
 slug: meraki-ap-trial
 title: Meraki AP Trial
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - meraki
 - wireless

@@ -4,9 +4,9 @@ date: 2014-05-24 05:34:26+00:00
 slug: proxy-arp-sucks
 title: Proxy ARP Sucks
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- ARP
+- arp
 ---
 
 Proxy ARP was often used in network designs 10–15 years ago, to enable NAT. It helped get around some specific challenges, but it was always an administrative hassle, and caused significant scaling issues. There’s very little reason to use it these days, but sadly it still lingers on, just waiting to catch out junior engineers.

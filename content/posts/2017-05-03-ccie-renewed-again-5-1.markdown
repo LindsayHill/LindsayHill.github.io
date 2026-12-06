@@ -6,7 +6,7 @@ title: CCIE Renewed Again - Exam 400-101 v5.1
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 ---
 
 It came around again: CCIE renewal. [Last time I renewed](/ccie-renewed-exam-400-101/), I wasn't sure if I should do it again. But I gave in, passed the [CCIE R&S Written Exam](http://www.cisco.com/c/en/us/training-events/training-certifications/exams/current-list/ccie-routing-switching.html), and moved one step closer to [Emeritus](http://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccie-program/emeritus.html). Turns out it wasn't that bad, and I should not have put it off for so long.

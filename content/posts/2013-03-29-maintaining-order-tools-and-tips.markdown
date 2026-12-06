@@ -6,7 +6,7 @@ title: 'Maintaining Order: Tools and Tips'
 categories:
 - Study
 tags:
-- CCIE
+- ccie
 - omnifocus
 - study
 - tools

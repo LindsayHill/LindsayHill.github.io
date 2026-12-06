@@ -4,11 +4,11 @@ date: 2013-08-07 02:06:21+00:00
 slug: dhcpv6-client-srx
 title: DHCPv6 Client on Juniper SRX-110
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 - juniper
-- SRX
+- srx
 ---
 
 Juniper recently released [12.1X45-D10 for the SRX-110](http://www.juniper.net/techpubs/en_US/junos12.1x45/information-products/topic-collections/release-notes/12.1x45/index.html). The key new feature for me was [DHCPv6 Client](http://www.juniper.net/techpubs/en_US/junos12.1x45/information-products/topic-collections/release-notes/12.1x45/index.html?topic-72762.html#jd0e458) support - finally! It's still new, and buggy, and I wouldn't rush it into production, but if you need DHCPv6 client support, it's here. These are my notes on how I've configured it to get it working.

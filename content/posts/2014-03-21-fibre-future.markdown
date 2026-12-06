@@ -4,10 +4,10 @@ date: 2014-03-21 22:15:31+00:00
 slug: fibre-future
 title: The Fibre Future is Coming
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - fibre
-- UFB
+- ufb
 ---
 
 In New Zealand, one company controls the copper cabling delivered to houses. They sell access to Retail ISPs, at a fixed price. Individual customer connections are mapped through to the ISP, who handles all customer management, upstream access, enhanced services, etc. This means that most people have many options for their ISP, with everyone competing on a common platform. Switching ISP is trivial, and so churn rates are high.

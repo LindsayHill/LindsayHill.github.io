@@ -1,11 +1,11 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2024-10-27T20:00:00-07:00"
 slug: juniper-release-process
 tags:
-- Juniper
+- juniper
 title: Juniper Release Process 2024 Redux
 ---
 

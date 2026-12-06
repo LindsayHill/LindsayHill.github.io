@@ -4,7 +4,7 @@ date: 2014-05-26 19:00:06+00:00
 slug: war-stories-proxy-arp-auto-configuration
 title: 'War Stories: Proxy ARP Auto-Configuration'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 series: 'War Stories'
 tags:
 - war stories

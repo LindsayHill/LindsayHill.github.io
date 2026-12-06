@@ -6,8 +6,8 @@ title: Savvius Insight and the use of Elastic
 categories:
 - NMS
 tags:
-- Savvius
-- Splunk
+- savvius
+- splunk
 ---
 
 Last week Savvius [announced](https://www.savvius.com/company/news/press_release/2017-05-16) upgraded versions of its [Insight network visibility appliances](https://www.savvius.com/products/network_visibility_performance_diagnostics/savvius_insight). These have the usual performance and capacity increases you'd expect, and fill a nice gap in the market.

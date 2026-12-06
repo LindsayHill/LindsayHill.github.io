@@ -6,7 +6,7 @@ title: Website Migration Complete
 categories:
 - Blog
 tags:
-- Blog
+- blog
 ---
 
 I have completed migrating my website to [GitHub Pages](https://pages.github.com). URLs and [RSS feed](/feed/) location should remain the same.

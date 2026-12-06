@@ -4,10 +4,10 @@ date: 2014-01-14 09:34:56+00:00
 slug: sdn-app-stores
 title: SDN App Stores - My Network is not a Phone
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
-- SDN
+- sdn
 ---
 
 I've been thinking a lot about HP's SDN App Store approach. In case you missed it, HP's vision is to deliver an App Store for SDN applications, similar to Apple's App Store. They want to have all SDN applications available in one place, with centralised purchasing and distribution. It will include both HP and 3rd Party-developed applications. [HP says:](http://h17007.www1.hp.com/us/en/networking/solutions/technology/sdn/index.aspx#tab=TAB4)

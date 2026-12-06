@@ -4,11 +4,11 @@ date: 2015-06-07 05:10:53+00:00
 slug: brocade-certified-vrouter-engineer
 title: Brocade Certified vRouter Engineer
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Brocade
-- NFV
-- SDN
+- brocade
+- nfv
+- sdn
 ---
 
 If you've visited the [Brocade](http://www.brocade.com/) website recently, you've probably seen the "[Free NFV Certification](http://www.brocade.com/forms/jsp/nfv-certification/index.jsp?src=WS&lsd=BRCD&lst=Banner&cn=SDN-GDG-14Q3-CERT-NFV%20Cert)" banner. I signed up for this several months ago, but had put off completing the course. I had a little downtime recently prior to starting [work at Brocade](/the-next-step-brocade/), so I completed this course & exam. Here's my impressions.

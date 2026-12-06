@@ -4,9 +4,9 @@ date: 2015-01-10 05:58:07+00:00
 slug: network-field-day-9
 title: Network Field Day 9
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
+- nfd
 ---
 
 I had a fantastic time at [Network Field Day 8](/network-field-day-8-im-going/), and now I've been lucky enough to be invited back to [NFD9](http://techfieldday.com/event/nfd9/) this February.

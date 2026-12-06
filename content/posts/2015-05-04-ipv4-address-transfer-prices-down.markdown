@@ -4,10 +4,10 @@ date: 2015-05-04 10:09:26+00:00
 slug: ipv4-address-transfer-prices-down
 title: IPv4 Address Transfer Prices Down?
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- APNIC
-- IPv6
+- apnic
+- ipv6
 ---
 
 Last year I wrote about the [IPv4 Address Transfer Process](/ipv4-address-transfer-process/). Recently I was involved in another IPv4 transfer. I was surprised to see that IPv4 prices have fallen in the last year. I have done some rudimentary analysis of the APNIC transfer statistics to try to figure out why.

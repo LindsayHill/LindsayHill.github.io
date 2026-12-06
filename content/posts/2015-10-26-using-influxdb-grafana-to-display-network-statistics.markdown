@@ -6,8 +6,8 @@ title: Using InfluxDB + Grafana to Display Network Statistics
 categories:
 - NMS
 tags:
-- Grafana
-- InfluxDB
+- grafana
+- influxdb
 - snmp
 ---
 

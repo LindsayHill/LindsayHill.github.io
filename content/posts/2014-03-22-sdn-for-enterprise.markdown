@@ -4,9 +4,9 @@ date: 2014-03-22 18:00:40+00:00
 slug: sdn-for-enterprise
 title: SDN for Enterprise
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- SDN
+- sdn
 ---
 
 SDN is the buzzword _du jour_ in the networking industry, but it's hard to make sense of what it might mean for "normal" people. Here's my take on what SDN solutions & architectures might look like in the Enterprise space, and the problems that it could solve.
