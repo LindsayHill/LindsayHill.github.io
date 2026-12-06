@@ -7,7 +7,7 @@ categories:
 - Worklife
 tags:
 - consulting
-- SolarWinds
+- solarwinds
 ---
 
 A [Miktrotik](http://www.mikrotik.com/) course was held in my area recently, and I thought “They make some really cool stuff, and it's amazing value. Maybe I should go on the course?” But then I thought: “Who’s going to pay me for Mikrotik expertise? The people who purchase Mikrotik are engineers deploying it themselves, and they don’t have the budget or desire to pay for external consulting resources.”

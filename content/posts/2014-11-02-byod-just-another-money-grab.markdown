@@ -6,7 +6,7 @@ title: 'BYOD: Just another money-grab?'
 categories:
 - Worklife
 tags:
-- BYOD
+- byod
 - worklife
 ---
 

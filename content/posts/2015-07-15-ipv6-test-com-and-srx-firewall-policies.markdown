@@ -6,8 +6,8 @@ title: IPv6-test.com and SRX firewall policies
 categories:
 - Security
 tags:
-- IPv6
-- SRX
+- ipv6
+- srx
 ---
 
 [ipv6-test.com](http://ipv6-test.com/) is a useful site for testing IPv4 & IPv6 connectivity. It checks that v4 & v6 are working as expected, and reports your browser v4/v6 preferences. It does have one oddity with ICMPv6 tests. Here's what I did to work around it with my SRX setup.

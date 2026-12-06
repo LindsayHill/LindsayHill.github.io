@@ -6,7 +6,7 @@ title: Brocadecom
 categories:
 - Worklife
 tags:
-- Brocade
+- brocade
 ---
 
 The news is public: Broadcom is acquiring Brocade, my employer. Official announcement [here](https://community.brocade.com/t5/Wingspan/Broadcom-to-Acquire-Brocade/ba-p/89520), and some (unofficial) commentary [here](http://packetpushers.net/3-possible-outcomes-brocades-ip-networking-business/). What's happening, and what does it mean for me? There's limits to what I can say - either because I don't have the answers, or because it's not public. But here's a little bit of info for readers wondering what will happen to me.

@@ -6,7 +6,7 @@ title: Think Bigger
 categories:
 - Opinion
 tags:
-- IoT
+- iot
 ---
 
 I get frustrated by those who take a narrow view of technology, and progress in general. They see things in terms of where they are now, and where they were. But they struggle to see a bit further out. The Internet of Things is a good example of this.

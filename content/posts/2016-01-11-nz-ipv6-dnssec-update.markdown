@@ -4,9 +4,9 @@ date: 2016-01-11 06:33:01+00:00
 slug: nz-ipv6-dnssec-update
 title: NZ IPv6 & DNSSEC Update
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 ---
 
 A year ago I published a table of [New Zealand ISP IPv6 support](/ipv6-availability-in-new-zealand/). At the time support was fairly poor. I'm pleased to report that things have gotten better over the last year. There has also been a very pleasing uptick in DNSSEC support.

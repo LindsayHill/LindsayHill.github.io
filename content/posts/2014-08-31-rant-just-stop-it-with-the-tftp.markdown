@@ -4,9 +4,9 @@ date: 2014-08-31 04:10:31+00:00
 slug: rant-just-stop-it-with-the-tftp
 title: 'Rant: Just stop it with the TFTP'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- TFTP
+- tftp
 ---
 
 [TFTP](http://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol) was first defined in 1980. That is a very long time ago in IT, and while it’s had a good run, it’s time for network engineers to stop using TFTP. It’s slow, insecure, and there are better options available.

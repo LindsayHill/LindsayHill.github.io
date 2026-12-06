@@ -6,7 +6,7 @@ title: Stretching the Container Metaphor
 categories:
 - Opinion
 tags:
-- Containers
+- containers
 ---
 
 The Docker/shipping container metaphor is overdone. I don't think people have fully thought through what it might mean if containers do the same thing to computing as they did to shipping. Are we prepared for hipsters taking over derelict data centers?

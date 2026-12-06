@@ -12,7 +12,7 @@ categories:
 - NMS
 tags:
 - hp
-- SIM
+- sim
 ---
 
 Recently I upgraded an [HP SIM](http://h18013.www1.hp.com/products/servers/management/hpsim/index.html) system from 7.1 to 7.2 on Windows 2008 R2. After the upgrade, SNMP discovery and data collection failed for all systems - servers, switches, blade enclosures, etc. WMI monitoring/discovery of Windows-based systems was working, and SNMP traps were being received, but SNMP polling was failing. Here's how I diagnosed and fixed it.

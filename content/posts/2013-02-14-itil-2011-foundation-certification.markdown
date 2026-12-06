@@ -7,7 +7,7 @@ categories:
 - Study
 tags:
 - certification
-- ITIL
+- itil
 - study
 ---
 

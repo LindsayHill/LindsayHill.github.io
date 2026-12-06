@@ -6,8 +6,8 @@ title: 'Extreme Transition At Last'
 categories:
 - Worklife
 tags:
-- Brocade
-- Extreme
+- brocade
+- extreme
 ---
 
 It is now almost 12 months since the first announcement that [Broadcom was to acquire Brocade](/brocadecom/), and sell off the IP parts of the business. It took another 6 months to get confirmation that [Extreme Networks](/news-at-last-its-extreme/) would be buying my business unit (SRA).

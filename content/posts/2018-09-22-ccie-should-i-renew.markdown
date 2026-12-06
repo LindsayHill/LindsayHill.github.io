@@ -6,7 +6,7 @@ title: CCIE - Should I Renew?
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - opinion
 ---
 

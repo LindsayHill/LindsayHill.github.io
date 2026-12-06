@@ -6,8 +6,8 @@ title: Junos SNMP via Routing Instance
 categories:
 - NMS
 tags:
-- Juniper
-- SNMP
+- juniper
+- snmp
 ---
 
 Juniper [routing instances](https://www.juniper.net/documentation/en_US/junos/topics/concept/routing-instances-overview.html) are very useful when you need separate routing tables on the one device, for example to separate customers. Junos lets you configure SNMP polling of routing instances, so customers can poll "their" interfaces using `'instance_name'@'community'`. All very useful. But it wasn't obvious to me how to poll the **default** table via an interface in a routing instance. The trick is to just use `@'community'`. Here's an example.

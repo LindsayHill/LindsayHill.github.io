@@ -4,9 +4,9 @@ date: "2020-05-30T17:30:00-07:00"
 slug: juniper-direct-local-routes
 title: Juniper Direct vs Local Routes
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 Juniper routers consider a directly configured IP as a "direct" route, except when you use a `/32` mask (for IPv4). Then it is a "local" route. This caused me some confusion when creating a policy to redistribute loopback IP addresses into BGP.

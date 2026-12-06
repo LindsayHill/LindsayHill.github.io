@@ -6,8 +6,8 @@ title: CircleCI, Docker and Systemd
 categories:
 - Coding
 tags:
-- CircleCI
-- Ansible
+- circleci
+- ansible
 ---
 
 I have been battling to get the combination of CircleCI, Docker and systemd to play together. After much frustration, I have a workable solution. Machine Executor, `privileged: true`, cgroup passthrough, and disabling AppArmor.

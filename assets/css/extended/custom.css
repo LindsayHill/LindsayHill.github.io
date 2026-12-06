@@ -1,0 +1,49 @@
+/* Site-specific additions to PaperMod (picked up automatically from assets/css/extended/) */
+
+/* note / warning / tip shortcodes */
+.md-content .callout {
+  margin: 1.5rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid;
+  border-radius: var(--radius);
+  background: var(--code-bg);
+}
+.md-content .callout-note    { border-color: #3b82f6; }
+.md-content .callout-tip     { border-color: #16a34a; }
+.md-content .callout-warning { border-color: #dc2626; }
+.md-content .callout-label   { margin-right: 0.25em; }
+
+/* series shortcode */
+.md-content .seriesNote {
+  margin: 1.5rem 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.md-content .seriesNote p { margin-bottom: 0.5rem; }
+.md-content .seriesNote ul { margin-bottom: 0; }
+
+/* {.image-caption} paragraphs under images */
+.md-content .image-caption {
+  margin-top: -0.75rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+/* old Jekyll anchors kept on the categories/tags pages */
+.terms-tags li:target a { outline: 2px solid var(--tertiary); }
+
+/* Home intro: PaperMod gives this a 320px minimum height and a 34px heading that
+   repeats the site name from the header. Size it to its content instead. */
+.first-entry.home-info {
+  min-height: 0;
+  margin: 0 0 var(--gap) 0;
+}
+.first-entry.home-info .entry-header h1 {
+  font-size: 24px;
+}
+.first-entry.home-info .entry-content {
+  margin: 4px 0 8px;
+  color: var(--secondary);
+}

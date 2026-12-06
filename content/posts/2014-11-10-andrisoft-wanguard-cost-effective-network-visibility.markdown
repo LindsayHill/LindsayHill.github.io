@@ -6,9 +6,9 @@ title: 'Andrisoft Wanguard: Cost-Effective Network Visibility'
 categories:
 - Security
 tags:
-- DDoS
+- ddos
 - netflow
-- RTBH
+- rtbh
 ---
 
 [Andrisoft](http://www.andrisoft.com/) [Wansight](http://www.andrisoft.com/software/wansight) and [Wanguard](http://www.andrisoft.com/software/wanguard) are tools for network traffic monitoring, visibility, anomaly detection and response. I’ve used them, and think that they do a good job, for a reasonable price.

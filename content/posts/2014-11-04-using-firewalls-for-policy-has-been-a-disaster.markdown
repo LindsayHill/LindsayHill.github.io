@@ -7,7 +7,7 @@ categories:
 - Security
 tags:
 - policy
-- SDN
+- sdn
 ---
 
 Almost every SDN vendor today talks about policy, how they make it easy to express and enforce network policies. [Cisco ACI](http://www.cisco.com/c/en/us/solutions/data-center-virtualization/application-centric-infrastructure/index.html), [VMware NSX](http://www.vmware.com/products/nsx/features), [Nuage Networks](http://www.nuagenetworks.net/products/), [OpenStack Congress](https://wiki.openstack.org/wiki/Congress), etc. This sounds fantastic. Who wouldn't want a better, simpler way to get the network to apply the policies we want? But maybe it's worth taking a look at how we manage policy today with firewalls, and why it doesn't work.

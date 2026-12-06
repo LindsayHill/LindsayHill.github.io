@@ -4,9 +4,9 @@ date: "2021-12-20T21:00:00-07:00"
 slug: ex3400-disk-space
 title: EX3400 Disk Space and Upgrades
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 The Juniper EX3400 switch series is a decent access switch. But a Product Manager chose to save $0.50 on COGS by choosing a 2GB disk. That's just not enough space to handle normal Junos upgrades. This has wasted untold engineer hours on busywork. I hope that person (A) got a bonus, and (B) is never allowed to under-spec hardware again.

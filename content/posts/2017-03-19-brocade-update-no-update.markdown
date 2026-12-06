@@ -6,7 +6,7 @@ title: 'Brocade Update: No Update'
 categories:
 - Worklife
 tags:
-- Brocade
+- brocade
 ---
 
 This blog has been quiet since my last post in November 2016, covering the announcement that [Broadcom is acquiring Brocade](/brocadecom/), and selling off my part of the business. That was over four months ago, and many of you will be wondering what's happening. Unfortunately I have no real news: we still don't know what's happening.

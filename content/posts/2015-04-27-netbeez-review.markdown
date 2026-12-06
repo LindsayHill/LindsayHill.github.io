@@ -6,7 +6,7 @@ title: NetBeez Review
 categories:
 - NMS
 tags:
-- NFD
+- nfd
 ---
 
 [NetBeez](http://netbeez.net/) presented at [Network Field Day 9](http://techfieldday.com/event/nfd9/), where they showed us their solution for distributed [network performance monitoring](http://datanetworkingtalk.com/what-it-is-and-what-it-beez-like/). They gave the delegates a NetBeez agent to take home and test. I've run it for the last two months, and I've been happy with how it has performed.

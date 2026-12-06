@@ -4,9 +4,9 @@ date: 2020-05-11
 slug: juniper-arp-policer
 title: Juniper Default ARP Policer
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 Juniper devices have a default ARP policer that drops ARP requests and responses over 150kbps. By default, this is an aggregate policer that applies to **all** interfaces. This can lead to unexpected behavior when high levels of ARP on one interface lead to BGP session drops on another interface. You can't change the default policer limits, but you can create a new policer, with higher limits.

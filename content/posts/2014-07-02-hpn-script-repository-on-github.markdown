@@ -4,10 +4,10 @@ date: 2014-07-02 06:14:22+00:00
 slug: hpn-script-repository-on-github
 title: HPN Script Repository on GitHub
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
-- Python
+- python
 ---
 
 Dobias van Ingen is working to get an HP Networking [scripting community](http://abouthpnetworking.com/2014/06/30/always-wanting-to-join-new-hpn-scripting-github-community/) together. This is to take advantage of various HPN scripting capabilities, [such as](http://abouthpnetworking.com/2014/06/19/hp-network-scripting/):

@@ -4,11 +4,11 @@ date: 2014-11-18 23:07:16+00:00
 slug: irulestcl-watch-the-comments
 title: iRules/Tcl - Watch the Comments
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- F5
+- f5
 - programming
-- TCL
+- tcl
 ---
 
 It's pretty common practice to 'comment out' lines in scripts. The code stays in place, but doesn't get executed. Perfect for testing, when you might need more debug output, or you want to run a slightly different set of actions. But you have to be careful when commenting out lines - it might catch you out, and the F5 iRules editor won't save you.

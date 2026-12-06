@@ -4,9 +4,9 @@ date: 2014-02-07 19:00:18+00:00
 slug: hp-wireless-future
 title: 'HP Wireless Future: Reading the Tea Leaves'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Comware
+- comware
 - hp
 - procurve
 - wireless

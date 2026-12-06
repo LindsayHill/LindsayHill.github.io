@@ -6,8 +6,8 @@ title: More Ansible Modules for Extreme
 categories:
 - Automation
 tags:
-- Ansible
-- Extreme
+- ansible
+- extreme
 ---
 
 We published Ansible modules for [Extreme SLX devices](/ansible-slx/) earlier this year. Now we have modules covering all the main Extreme Switching & Routing product families - SLX, VDX, MLX, EXOS, VSP.

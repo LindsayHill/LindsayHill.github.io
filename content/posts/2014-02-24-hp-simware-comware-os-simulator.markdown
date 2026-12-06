@@ -4,9 +4,9 @@ date: 2014-02-24 18:00:46+00:00
 slug: hp-simware-comware-os-simulator
 title: HP Simware - Comware OS Simulator
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Comware
+- comware
 - hp
 - study
 ---

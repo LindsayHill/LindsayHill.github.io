@@ -7,8 +7,8 @@ categories:
 - Worklife
 tags:
 - career
-- NFD
-- SDN
+- nfd
+- sdn
 - worklife
 ---
 

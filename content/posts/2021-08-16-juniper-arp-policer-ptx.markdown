@@ -4,9 +4,9 @@ date: "2021-08-16T23:00:00-07:00"
 slug: juniper-arp-policer-ptx
 title: Juniper ARP Policer on PTX
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 I've written before about the [default ARP policer on Juniper MX](/juniper-arp-policer/). It can create some odd failure conditions when you're connected to noisy networks such as large Internet Exchanges. [Junos OS Evolved](https://www.juniper.net/documentation/us/en/software/junos/evo-overview/topics/concept/evo-overview.html), as used on platforms like the [PTX10003](https://www.juniper.net/us/en/products/routers/ptx-series/ptx10003-packet-transport-router.html) has low default values for ARP and ICMPv6 ND DDoS protections. It will cause the same problems, but is easier to diagnose and mitigate.

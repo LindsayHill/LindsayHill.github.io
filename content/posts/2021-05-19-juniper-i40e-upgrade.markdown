@@ -4,9 +4,9 @@ date: "2021-05-19T21:30:00-07:00"
 slug: juniper-i40e-upgrade
 title: Juniper i40e NVM Firmware Upgrade
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 Juniper Routing Engines with VM Host need an [i40e NVM firmware upgrade](https://kb.juniper.net/InfoCenter/index?page=content&id=TSB17603). The procedure is a pain in the ass, and documentation is not great. But you can't avoid the upgrade any more. New Junos versions need the firmware upgrade, and replacement REs will [ship with it already installed](https://kb.juniper.net/InfoCenter/index?page=content&id=TSB17978). Here's some tips on doing the upgrade.

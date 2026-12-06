@@ -7,7 +7,7 @@ categories:
 - CCIE
 tags:
 - career
-- CCIE
+- ccie
 ---
 
 Today marks one year since I passed CCIE Routing and Switching, and was branded number 36708. This is supposed to be a huge achievement, bringing fame and fortune, right? You're supposed to immediately change jobs, with an accompanying large pay rise, right? No more drudgery for me, I'm a rock star now! Isn't that how it's supposed to work? Let's look at what's changed in the last 12 months for me:

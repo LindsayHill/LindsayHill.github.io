@@ -6,7 +6,7 @@ title: Disappointed With Check Point
 categories:
 - Security
 tags:
-- Check Point
+- check point
 ---
 
 I have recently started working with Check Point products again, after a 5-year break. This has given me a different perspective on how they are progressing. It has been disappointing to see that they're still suffering from some of the same old bugs. Some of the core functionality is now showing its age, and is no longer appropriate for modern networks.

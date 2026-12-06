@@ -6,7 +6,7 @@ title: VRF-Aware SNMP on Brocade VDX
 categories:
 - NMS
 tags:
-- Brocade
+- brocade
 - snmp
 ---
 

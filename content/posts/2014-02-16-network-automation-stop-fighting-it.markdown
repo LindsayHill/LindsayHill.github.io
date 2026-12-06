@@ -6,7 +6,7 @@ title: Network Automation - Stop Fighting It
 categories:
 - Opinion
 tags:
-- SDN
+- sdn
 ---
 
 Network Engineers should be embracing the idea of automating away the drudgery of running a network. They should be looking for ways to ensure the network can dynamically change its operation to ensure optimal application performance. But it seems there will be a lot of resistance to this, and it won't be technical: It will be cultural.

@@ -3,23 +3,92 @@ locale = "en-us"
 title = "Lindsay Hill"
 timeZone = "UTC"
 summaryLength = 1
+capitalizeListTitles = false  # show tags as written ("hp", not "Hp")
 enableRobotsTXT = false
 disableKinds = ["taxonomy"]
 
+theme = "PaperMod"
+
+[pagination]
+  # Tag/category pages were never paginated; keep each on one page.
+  pagerSize = 1000
+  disableAliases = true  # no /tag/x/page/1/ redirect stubs
+
 [params]
+  env = "production"
   description = "automation, networking, worklife"
-  logo = "assets/images/logo.jpg"
-  paginate = 12
-  [params.authors.lindsay]
-    name = "Lindsay"
-    display_name = "Lindsay"
-    gravatar = "fc3d5295f7b670886cdbabd7287d0b14"
-    web = "https://lkhill.com"
+  author = "Lindsay Hill"
+  paginate = 12            # posts per home page (/, /page2/, ...)
+  mainSections = ["posts"]
+  defaultTheme = "auto"
+  DateFormat = "2 January 2006"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  ShowBreadCrumbs = false
+  hideAuthor = true
+  disableSpecial1stPost = true
+
+  [params.homeInfoParams]
+    Title = "Lindsay Hill"
+    Content = "automation, networking, worklife"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/LindsayHill"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/nz-lindsay-hill"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/feed/index.xml"
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:lindsay.k.hill@gmail.com"
+
+  [params.assets]
+    favicon = "/favicon.ico"
+    favicon16x16 = "/favicon-16x16.png"
+    favicon32x32 = "/favicon-32x32.png"
+    apple_touch_icon = "/apple-touch-icon.png"
+
+  [params.label]
+    text = "Lindsay Hill"
+    icon = "/assets/images/logo.png"
+    iconHeight = 30
+
+  [params.fuseOpts]
+    keys = ["title", "summary", "content"]
+
+[menu]
+  [[menu.main]]
+    name = "Archive"
+    url = "/archives/"
+    weight = 10
+  [[menu.main]]
+    name = "Categories"
+    url = "/categories.html"
+    weight = 20
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags.html"
+    weight = 30
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 40
+  [[menu.main]]
+    name = "About"
+    url = "/about.html"
+    weight = 50
 
 # Keep the Jekyll URL structure
 [permalinks]
   [permalinks.page]
     posts = "/:slug/"
+    # /pageN/ and /YYYY/ pages made by content/generated/_content.gotmpl
+    generated = "/:contentbasename/"
   [permalinks.term]
     categories = "/category/:slug/"
     tags = "/tag/:slug/"
@@ -43,7 +112,7 @@ disableKinds = ["taxonomy"]
     rel = "alternate"
 
 [outputs]
-  home = ["html", "rss", "atom"]
+  home = ["html", "rss", "atom", "json"]  # json: search index for /search/
   section = ["html"]
   term = ["html"]
   page = ["html"]

@@ -6,7 +6,7 @@ title: DNSSEC - Moving the Needle
 categories:
 - Security
 tags:
-- DNS
+- dns
 - security
 ---
 

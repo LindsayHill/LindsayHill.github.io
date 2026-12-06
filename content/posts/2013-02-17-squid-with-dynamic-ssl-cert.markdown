@@ -7,7 +7,7 @@ categories:
 - Security
 tags:
 - squid
-- SSL
+- ssl
 ---
 
 If you implement a proxy server for security reasons, you must implement SSL Intercept, or anyone can waltz on past your anti-virus, filtering, and content restrictions. For a previous employer, I needed to configure squid to support SSL Intercept. At the time, it was not well documented, and had a few issues. Hopefully this helps someone out.

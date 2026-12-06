@@ -1,11 +1,11 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2023-09-24T15:00:00-07:00"
 slug: why-single-port-lag
 tags:
-- Juniper
+- juniper
 title: Why Single-Port LAGs?
 ---
 I recommend always using LACP for external connections. It will make your life easier, even when you only have a single connection. Here's why we do it.

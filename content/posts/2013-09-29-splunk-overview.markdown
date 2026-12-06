@@ -7,7 +7,7 @@ categories:
 - NMS
 tags:
 - logs
-- Splunk
+- splunk
 ---
 
 This is a quick overview of Splunk - what it is, how it works, what makes it good, and how you might use it. I like Splunk, and I think most engineers should have at least a passing familiarity with it.

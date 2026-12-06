@@ -7,7 +7,7 @@ categories:
 - CCIE
 series: 'CCIE Preparation'
 tags:
-- CCIE
+- ccie
 ---
 
 {{< series >}}

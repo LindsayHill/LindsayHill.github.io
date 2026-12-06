@@ -6,7 +6,7 @@ title: CCIE Version 5 Update
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - cisco
 - study
 ---

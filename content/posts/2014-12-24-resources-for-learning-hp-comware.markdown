@@ -7,7 +7,7 @@ categories:
 - Study
 tags:
 - hp
-- VSR
+- vsr
 ---
 
 HP is making more resources available to help with learning Comware. They've added free labs and courses to the already published simulators and virtual routers. This is a good resource for those looking to get started with Comware.

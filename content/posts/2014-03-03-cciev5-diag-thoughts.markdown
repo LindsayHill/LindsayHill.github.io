@@ -6,7 +6,7 @@ title: CCIEv5 DIAG Thoughts
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 ---
 
 The CCIE Routing & Switching [v5 blueprint](http://www.cisco.com/web/learning/certifications/expert/ccie_rs/docs/ccieRS_examUpdates4-5.pdf) introduces a new module in the lab exam: DIAG. This section does not have any direct device access, but instead uses a variety of information sources, including some console output.

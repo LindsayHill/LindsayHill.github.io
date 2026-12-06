@@ -4,7 +4,7 @@ date: 2014-02-14 05:00:36+00:00
 slug: war-stories-switch-duplex
 title: 'War Stories: Switches Lying about Duplex Mismatches'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 series: 'War Stories'
 tags:
 - war stories

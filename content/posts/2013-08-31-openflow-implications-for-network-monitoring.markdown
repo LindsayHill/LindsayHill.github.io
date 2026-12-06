@@ -6,8 +6,8 @@ title: OpenFlow implications for network monitoring
 categories:
 - NMS
 tags:
-- OpenFlow
-- SDN
+- openflow
+- sdn
 ---
 
 I've been reading more about OpenFlow recently, and something that was pointed out to me was that OpenFlow offers features that could give us deeper insights into our traffic flows, without necessarily modifying them. Whilst not being a full replacement for NetFlow/sFlow, it would be far better than just guessing at what an application is doing. I'm pretty excited about the possibilities.

@@ -4,9 +4,9 @@ date: 2015-07-13 04:48:35+00:00
 slug: its-2015-supports-ipv6-should-mean-full-support
 title: 'It''s 2015: ''Supports IPv6'' should mean full support'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 ---
 
 It's 2015. ARIN is [finally out of IPv4 addresses](https://www.arin.net/resources/request/ipv4_countdown.html), more than [20% of Google users in the US are using IPv6](http://6lab.cisco.com/stats/search.php)...and vendors are still doing a half-assed job with IPv6 support. I purchased a new [TP-Link](http://www.tp-link.com.au) Wi-Fi router/modem recently, and it doesn't fully support IPv6. It's not good enough, and I will be returning it.

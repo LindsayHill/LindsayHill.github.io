@@ -6,7 +6,7 @@ title: /bin/sh - checking for bash vs dash incompatibilities
 categories:
 - Blog
 tags:
-- CLI
+- cli
 ---
 
 I have been investigating a problem where an application would install on RHEL/CentOS, but not on Ubuntu. I tracked it down to a problem with shell scripts that assumed that `/bin/sh` was `bash`. Ubuntu uses [dash by default](https://wiki.ubuntu.com/DashAsBinSh), so some '[bashisms](http://mywiki.wooledge.org/Bashism)' don't work. This will be old news to Ubuntu types that migrated to dash a while back, but I normally use CentOS/RHEL systems, and/or well-behaved cross-platform scripts. Luckily '[checkbashisms](http://sourceforge.net/projects/checkbaskisms/)' can help with figuring out what changes are needed.

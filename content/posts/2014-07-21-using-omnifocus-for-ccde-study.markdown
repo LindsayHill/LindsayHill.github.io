@@ -6,8 +6,8 @@ title: Using OmniFocus for CCDE Study
 categories:
 - Study
 tags:
-- CCDE
-- CCIE
+- ccde
+- ccie
 - omnifocus
 - study
 ---

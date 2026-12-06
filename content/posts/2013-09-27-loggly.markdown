@@ -6,7 +6,7 @@ title: Loggly - Responsive Log Management
 categories:
 - Blog
 tags:
-- Loggly
+- loggly
 - logs
 ---
 

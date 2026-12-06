@@ -7,7 +7,7 @@ categories:
 - HP NNMi
 tags:
 - hp
-- RAMS
+- rams
 ---
 
 HP is discontinuing support for HP Route Analytics Management Software, aka RAMS. RAMS is an extremely powerful system for managing large networks, but it always struggled to fit in with the rest of the HP Software suite.

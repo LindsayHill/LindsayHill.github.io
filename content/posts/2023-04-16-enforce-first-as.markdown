@@ -1,11 +1,11 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2023-04-16T18:00:00-07:00"
 slug: enforce-first-as
 tags:
-- Juniper
+- juniper
 title: Enforcing First AS in BGP
 ---
 The BGP RFCs state that external BGP peers should insert their own AS into the AS PATH advertised to eBGP peers. Some peers strip their AS, generally for commercial gain. Juniper and Cisco have opposite default behaviors for handling this. Make sure you set `bgp enforce-first-as` on Juniper routers. Caveats apply.

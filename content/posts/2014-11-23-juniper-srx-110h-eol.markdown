@@ -7,8 +7,8 @@ categories:
 - Security
 tags:
 - fibre
-- SRX
-- UFB
+- srx
+- ufb
 ---
 
 Somehow I missed this when it was announced, but the Juniper SRX-110H-VA is End of Life, and is no longer supported for new software releases.

@@ -7,7 +7,7 @@ series: 'NMS Primer'
 categories:
 - NMS
 tags:
-- NMS
+- nms
 - series
 ---
 

@@ -6,7 +6,7 @@ title: Increased MTTR is Good?
 categories:
 - NMS
 tags:
-- PagerDuty
+- pagerduty
 ---
 
 In [Episode 167 of The Cloudcast](http://www.thecloudcast.net/2014/10/the-cloudcast-167-bringing-advanced.html) - "Bringing Advanced Analytics to DevOps", [Dave Hayes](https://twitter.com/eurica) brings up an interesting point about Mean Time to Resolution (MTTR). At about 8:30 in, he states:

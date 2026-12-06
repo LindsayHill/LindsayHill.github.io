@@ -8,7 +8,7 @@ categories:
 tags:
 - juniper
 - snmp
-- SRX
+- srx
 ---
 
 I use a Juniper SRX 110 at home, and [my ISP](http://www.snap.net.nz/) is enlightened enough to offer IPv6 by default to all customers. My devices are dual-stack, and I know that a lot of content is now available via IPv6 and IPv4. I've been trying to figure out how to measure the volume of IPv6 traffic, and I think I've got it figured out.

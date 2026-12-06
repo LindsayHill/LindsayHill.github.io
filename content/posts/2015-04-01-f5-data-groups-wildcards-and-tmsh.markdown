@@ -4,9 +4,9 @@ date: 2015-04-01 08:52:55+00:00
 slug: f5-data-groups-wildcards-and-tmsh
 title: F5 Data Groups, Wildcards and tmsh
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- F5
+- f5
 ---
 
 Just a quick note about a problem I ran into with adding data groups to an F5 system using tmsh. I wanted to add a string data group containing a list of URIs mapping to other URIs. This was for use in an iRule that will redirect these URIs.

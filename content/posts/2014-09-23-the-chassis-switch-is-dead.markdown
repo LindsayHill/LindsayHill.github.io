@@ -4,10 +4,10 @@ date: 2014-09-23 21:44:25+00:00
 slug: the-chassis-switch-is-dead
 title: The Chassis Switch is Dead
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - design
-- SDN
+- sdn
 ---
 
 The Chassis Switch is Dead. For most networks, chassis-based switches are no longer appropriate due to cost, inflexibility and risk. I see this as similar to servers, in that server blade chassis are no longer appropriate for most organisations. The alternatives are already better for cost & flexibility. The real question is what our management model will look like for those alternatives.

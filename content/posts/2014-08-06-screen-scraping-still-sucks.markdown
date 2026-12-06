@@ -6,8 +6,8 @@ title: 'Screen Scraping: Still Sucks'
 categories:
 - Opinion
 tags:
-- API
-- SDN
+- api
+- sdn
 ---
 
 I've written before about "[Why Screen Scraping Sucks](/why-screen-scraping-sucks/)." Well, I can report that nothing has changed. It still sucks. This time I got caught out by the changed behaviour of the "[logging host](http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/esm/command/esm-cr-book/esm-cr-a1.html#wp1503829690)" command.

@@ -6,7 +6,7 @@ title: CCIE Renewed Once More - Exam 400-101 v5.1
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 ---
 
 I've given in to the [Sunk Cost Fallacy](https://en.wikipedia.org/wiki/Sunk_cost) once more: I've renewed my CCIE. There was a lot of foot dragging this time around, and I only had four months to spare. But it's done, for another year. Here's some quick notes on my prep, and thoughts on the exam.

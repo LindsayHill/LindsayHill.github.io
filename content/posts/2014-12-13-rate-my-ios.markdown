@@ -4,7 +4,7 @@ date: 2014-12-13 21:30:54+00:00
 slug: rate-my-ios
 title: Rate my IOS?
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - app store
 - cisco

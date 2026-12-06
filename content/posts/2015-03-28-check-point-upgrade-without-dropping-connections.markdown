@@ -6,7 +6,7 @@ title: Check Point - Upgrade Without Dropping Connections
 categories:
 - Security
 tags:
-- Check Point
+- check point
 ---
 
 Check Point firewall upgrades have always been painful. The loss of connection state is a big part of this. Existing connections stop working, and many applications need restart. It looks like there is a way of minimising this pain on upgrade.

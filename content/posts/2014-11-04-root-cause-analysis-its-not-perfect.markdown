@@ -6,7 +6,7 @@ title: Root Cause Analysis - It's Not Perfect
 categories:
 - NMS
 tags:
-- NMS
+- nms
 ---
 
 Automated Root Cause Analysis promises a lot. High-end network monitoring systems promise that they can automatically isolate network problems, and only tell you about the thing that needs fixing. This sounds very enticing. Who wants a flood of alarms, when we could get just one alarm, telling us what we need to fix? But it's not perfect, and you do need to pay attention to it.

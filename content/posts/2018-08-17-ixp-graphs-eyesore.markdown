@@ -6,8 +6,8 @@ title: IXP Graphs are an Eyesore
 categories:
 - NMS
 tags:
-- NMS
-- IXP
+- nms
+- ixp
 ---
 
 Too many IXPs (and networkers in general) are using horrible outdated methods of graphing data. These are an ugly eyesore, and should be updated to something from this century. Big IXPs in particular have no excuse: they have the resources to do better.

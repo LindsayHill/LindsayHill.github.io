@@ -6,8 +6,8 @@ title: F5 APM, SRX and DTLS NAT Timeout
 categories:
 - Security
 tags:
-- F5
-- SRX
+- f5
+- srx
 ---
 
 I have been having issues using the [F5 APM](https://f5.com/products/modules/access-policy-manager) client behind a Juniper [SRX-110](http://www.juniper.net/us/en/products-services/security/srx-series/srx110/) using hide NAT. I believe I've tracked it down to the default timeout settings used for UDP services. Here's what I did to resolve it.

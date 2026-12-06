@@ -8,8 +8,8 @@ categories:
 tags:
 - hybrid
 - imc
-- OpenFlow
-- SDN
+- openflow
+- sdn
 ---
 
 The most interesting talk I attended at HP Discover in Las Vegas this year was Ken Gott's talk on "[Management of Software Defined Networks and Hybrid Environments with HP IMC](http://h30614.www3.hp.com/Discover/OnDemand/LasVegas2013/SessionDetail/c0f06c65-e4ec-4f64-9be5-1aed2d396786#.UfOSVGRga2w)." This talk outlined the architecture for how HP plans to manage hybrid network environments using IMC, and gave us a quick demo of the code.

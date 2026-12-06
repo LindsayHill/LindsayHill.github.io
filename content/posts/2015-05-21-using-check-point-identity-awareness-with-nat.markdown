@@ -6,8 +6,8 @@ title: Using Check Point Identity Awareness with NAT
 categories:
 - Security
 tags:
-- Check Point
-- NAT
+- check point
+- nat
 - security
 ---
 

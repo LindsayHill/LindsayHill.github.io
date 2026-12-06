@@ -4,7 +4,7 @@ date: 2016-05-31 04:53:10+00:00
 slug: vrrp-skew-time-and-always-be-learning
 title: VRRP Skew Time (and always be learning...)
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - networking
 ---

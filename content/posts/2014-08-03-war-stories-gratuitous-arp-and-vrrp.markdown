@@ -4,10 +4,10 @@ date: 2014-08-03 01:09:37+00:00
 slug: war-stories-gratuitous-arp-and-vrrp
 title: 'War Stories: Gratuitous ARP and VRRP'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 series: 'War Stories'
 tags:
-- ARP
+- arp
 - war stories
 ---
 

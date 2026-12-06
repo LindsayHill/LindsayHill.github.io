@@ -7,7 +7,7 @@ categories:
 - NMS
 tags:
 - automation
-- Brocade
+- brocade
 ---
 
 Brocade VDX switches have REST and NETCONF interfaces. The REST API uses the built-in HTTP server. By default, this uses plain-text HTTP. As of NOS 6.0, you can (and should!) use HTTPS. If NOS has a certificate configured, it will automatically use HTTPS. Here's how to configure it.

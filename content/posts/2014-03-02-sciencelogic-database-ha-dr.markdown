@@ -7,7 +7,7 @@ categories:
 - NMS
 - ScienceLogic
 tags:
-- HA
+- ha
 - sciencelogic
 ---
 

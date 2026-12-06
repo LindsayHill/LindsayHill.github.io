@@ -6,9 +6,9 @@ title: APIs Alone Aren't Enough
 categories:
 - Opinion
 tags:
-- API
-- NFD
-- NMS
+- api
+- nfd
+- nms
 ---
 
 Yes, we know: Your product has an API. Yawn. Sorry for not getting excited. That's just table stakes now. What I'm interested in is the pre-written integrations and code you have that does useful things with that API.

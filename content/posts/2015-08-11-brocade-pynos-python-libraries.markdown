@@ -4,10 +4,10 @@ date: 2015-08-11 04:22:23+00:00
 slug: brocade-pynos-python-libraries
 title: Brocade PyNOS Python Libraries
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Brocade
-- SDN
+- brocade
+- sdn
 ---
 
 PyNOS v1.1 has been published. This is a python library that simplifies automating Brocade VDX systems. It is built on top of ncclient, and uses NETCONF to communicate with the VDX systems. Using the libraries is much simpler than writing your own NETCONF calls.

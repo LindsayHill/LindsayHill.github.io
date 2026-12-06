@@ -6,7 +6,7 @@ title: SolarWinds DPI - Looks Interesting
 categories:
 - NMS
 tags:
-- SolarWinds
+- solarwinds
 ---
 
 **[UPDATE 26/6/14]** This code is now available as a [Release Candidate](http://thwack.solarwinds.com/community/solarwinds-community/product-blog/blog/2014/06/25/npm-110-release-candidate-now-available).

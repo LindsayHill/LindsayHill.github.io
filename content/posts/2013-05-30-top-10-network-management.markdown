@@ -6,7 +6,7 @@ title: Top 10 tips for Network Management
 categories:
 - NMS
 tags:
-- NMS
+- nms
 ---
 
 Many network faults I see are quite preventable, or could have been fixed far sooner, if basic network 'hygiene' had been maintained. Major faults are often the result of multiple small faults. Fix the small problems, and you won't get as many of the big problems. It's not glamorous, and you won't be seen as a hero for solving that production problem, but you will sleep better, and the network will run smoother. Here's my top 10 tips on maintaining good network hygiene:

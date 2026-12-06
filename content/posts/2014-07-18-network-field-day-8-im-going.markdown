@@ -4,9 +4,9 @@ date: 2014-07-18 07:20:29+00:00
 slug: network-field-day-8-im-going
 title: Network Field Day 8 - I'm Going!
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
+- nfd
 ---
 
 I am lucky enough to be invited to attend [Network Field Day 8](http://techfieldday.com/event/nfd8/) this September, in Silicon Valley. For 3 days, I get to hang out with some of the smartest people in this industry, talking about the latest products and developments in networking. How cool is that?

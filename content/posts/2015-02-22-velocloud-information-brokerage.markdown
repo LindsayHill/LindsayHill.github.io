@@ -4,10 +4,10 @@ date: 2015-02-22 03:48:15+00:00
 slug: velocloud-information-brokerage
 title: VeloCloud & Information Brokerage
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- NFD
-- SDN
+- nfd
+- sdn
 ---
 
 [VeloCloud](http://www.velocloud.com/) was the first presenter at [Network Field Day 9](http://techfieldday.com/event/nfd9). They are one of the new breed of SD-WAN vendors. I'm impressed by what they're doing, and and the potential it offers for re-thinking the way we do WAN connectivity. But I think the most interesting part is the increased visibility into how networks are performing.

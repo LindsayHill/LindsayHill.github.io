@@ -5,6 +5,8 @@ date: 2013-02-10 06:50:56+00:00
 slug: about
 title: About
 url: /about.html
+hideMeta: true
+ShowPostNavLinks: false
 ---
 
 I used to be on Twitter as [northlandboy](https://twitter.com/northlandboy). More likely to be on [LinkedIn](https://www.linkedin.com/in/nz-lindsay-hill) now. You can also email me at [lindsay.k.hill@gmail.com](mailto:lindsay.k.hill@gmail.com). GitHub profile is [LindsayHill](https://github.com/LindsayHill).

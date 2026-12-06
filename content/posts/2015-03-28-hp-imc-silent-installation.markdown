@@ -6,7 +6,7 @@ title: HP IMC Silent Installation
 categories:
 - HP IMC
 tags:
-- Ansible
+- ansible
 - hp
 - imc
 ---

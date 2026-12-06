@@ -6,7 +6,7 @@ title: Stop using mobiles for conference calls
 categories:
 - Opinion
 tags:
-- VoIP
+- voip
 ---
 
 Stop using legacy mobile audio, especially for conference calls. There are better alternatives. You’re doing your customers and colleagues a disservice by using mobile audio. It’s time we moved on. PSTN is not much better either - switch to VoIP, and give your ears a break from crappy audio connections.

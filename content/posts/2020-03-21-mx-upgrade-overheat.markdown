@@ -4,9 +4,9 @@ date: 2020-03-21
 slug: mx-upgrade-overheat
 title: Juniper MX Upgrades Causing Overheating
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Juniper
+- juniper
 ---
 
 Juniper changed the way they do temperature management on MX240 and MX480 chassis devices, somewhere between 15.1 and 17.3. The net result is that your chassis might run hotter after you upgrade, which can lead to the system shutting down some optics. Probably not what you want. Luckily there's a few hidden commands you can use to change this behavior

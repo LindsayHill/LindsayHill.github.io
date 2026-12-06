@@ -4,9 +4,9 @@ date: 2015-03-07 04:18:49+00:00
 slug: the-year-of-ipv6
 title: The Year of IPv6?
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- IPv6
+- ipv6
 ---
 
 IPv6 adoption has been slow. But I think it’s reaching a tipping point. I’m very close to calling 2015 “The year of IPv6.” There’s plenty of people who won’t believe me, but the statistics are very interesting. You need to keep a close on eye on what the data is saying.

@@ -7,8 +7,8 @@ categories:
 - CCIE
 series: 'CCIE Preparation'
 tags:
-- CCIE
-- SDN
+- ccie
+- sdn
 ---
 
 {{< series >}}

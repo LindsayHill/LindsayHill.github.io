@@ -4,10 +4,10 @@ date: 2013-10-14 05:14:07+00:00
 slug: hp-vsr1000-getting-started
 title: HP VSR1000 - Getting Started
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
-- VSR
+- vsr
 ---
 
 HP's "[VSR1000 Virtual Services Router](http://h17007.www1.hp.com/us/en/networking/products/routers/HP_VSR1000_Virtual_Services_Router_Series/index.aspx#tab=TAB1)" is now generally available. This was first [announced at Interop Las Vegas in May](http://blog.ipspace.net/2013/05/interop-product-launch-craze.html), but it wasn't until Interop NYC in September that it started shipping. This post will give a quick introduction to the VSR, and show how to get it up and running using VMware Fusion on Mac OS X.

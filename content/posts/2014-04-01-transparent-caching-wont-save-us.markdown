@@ -4,7 +4,7 @@ date: 2014-04-01 02:23:00+00:00
 slug: transparent-caching-wont-save-us
 title: Transparent Caching Won't Save Us
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - caching
 ---

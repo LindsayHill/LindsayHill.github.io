@@ -6,7 +6,7 @@ title: 'CCIE: Success!'
 categories:
 - CCIE
 tags:
-- CCIE
+- ccie
 - study
 ---
 

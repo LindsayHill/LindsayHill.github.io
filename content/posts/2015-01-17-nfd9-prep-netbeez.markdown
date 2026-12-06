@@ -6,8 +6,8 @@ title: 'NFD9 Prep: NetBeez'
 categories:
 - NMS
 tags:
-- NetBeez
-- NFD
+- netbeez
+- nfd
 ---
 
 I'm reviewing the presenters for [Network Field Day 9](http://techfieldday.com/events/nfd9), in particular looking at those I'm not familiar with. [NetBeez](http://netbeez.net/) is one of those making their first Tech Field Day appearance.

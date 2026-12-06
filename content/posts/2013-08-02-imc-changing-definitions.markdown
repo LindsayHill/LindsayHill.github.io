@@ -7,7 +7,7 @@ categories:
 - HP IMC
 tags:
 - imc
-- SQL
+- sql
 ---
 
 IMC has a predefined list of over 6,000 devices. This list maps sysOIDs to devices, so when you add a new device to IMC, it will say "this is a Cisco Catalyst 3560 Switch", or a "HP MSM 760 Wireless Controller", etc. Here's a sample of what that list looks like:

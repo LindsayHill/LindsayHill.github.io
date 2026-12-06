@@ -4,7 +4,7 @@ date: 2014-07-25 09:01:26+00:00
 slug: hp-network-simulator-virtualbox-version-issue
 title: HP Network Simulator - VirtualBox Version Issue
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
 ---

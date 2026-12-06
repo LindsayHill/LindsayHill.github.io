@@ -6,7 +6,7 @@ title: CPUG, and The Risk of Single-Admin Communities
 categories:
 - Opinion
 tags:
-- Check Point
+- check point
 - community
 ---
 

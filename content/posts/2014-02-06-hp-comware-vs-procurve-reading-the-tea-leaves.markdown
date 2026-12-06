@@ -4,9 +4,9 @@ date: 2014-02-06 19:00:27+00:00
 slug: hp-comware-vs-procurve-reading-the-tea-leaves
 title: 'HP Comware vs ProCurve: Reading the Tea-Leaves'
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- Comware
+- comware
 - hp
 - procurve
 - wireless

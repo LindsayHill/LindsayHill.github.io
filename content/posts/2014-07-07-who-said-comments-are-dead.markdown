@@ -8,7 +8,7 @@ categories:
 tags:
 - blogging
 - cisco
-- SDN
+- sdn
 ---
 
 We don't see as many comments on blog posts these days, as most discussion has moved to other forums, such as Twitter or Google+. But this doesn't mean that comments are completely dead.

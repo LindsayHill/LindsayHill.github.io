@@ -4,10 +4,10 @@ date: 2014-10-12 08:09:05+00:00
 slug: hp-sdn-app-store-launches
 title: HP SDN App Store Launches
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
 - hp
-- SDN
+- sdn
 ---
 
 HP's [SDN App Store](https://hpn.hpwsportal.com/catalog.html#/Home/Show) has finally seen the [light of day.](http://www8.hp.com/us/en/hp-news/press-release.html?id=1798074#.VDo0NymSyWE) This is intended to be a common platform for users and developers, to find and distributed real-world, practical SDN applications. Some of the launch apps include:

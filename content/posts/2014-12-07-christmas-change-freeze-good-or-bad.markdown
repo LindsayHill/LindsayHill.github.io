@@ -6,7 +6,7 @@ title: Christmas Change Freeze - Good or Bad?
 categories:
 - Worklife
 tags:
-- ITIL
+- itil
 ---
 
 We're approaching Christmas, and for many of us, that means we're about to enter an extended change freeze. This means an extended period when we shouldn't change anything, hoping to improve stability. ITIL Change Management tells us this is good. I'm not convinced.

@@ -7,7 +7,7 @@ categories:
 - CCIE
 tags:
 - bootcamp
-- CCIE
+- ccie
 - narbik
 - study
 ---

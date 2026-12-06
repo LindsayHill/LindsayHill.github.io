@@ -6,7 +6,7 @@ title: When the IPv6 Data Changes, so Should Your Opinion
 categories:
 - Opinion
 tags:
-- IPv6
+- ipv6
 ---
 
 Sky UK recently [completed their rollout](https://corporate.sky.com/media-centre/news-page/2016/sky-completes-roll-out-of-ipv6-becoming-the-first-major-uk-internet-provider-to-future-proof-its-service-for-customers) of IPv6. The uptake statistics are quite remarkable. If you think that people don't have IPv6-capable devices, or that their home routers can't handle IPv6...you really need to look at the data, and re-think your opinion.

@@ -6,7 +6,7 @@ title: What Happens When 20 Programs Poll The Network?
 categories:
 - NMS
 tags:
-- Python
+- python
 - sciencelogic
 ---
 

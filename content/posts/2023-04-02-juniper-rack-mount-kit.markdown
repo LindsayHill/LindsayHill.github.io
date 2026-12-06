@@ -1,11 +1,11 @@
 ---
 author: lindsay
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 date: "2023-04-02T20:00:00-07:00"
 slug: juniper-rack-mount-kit
 tags:
-- Juniper
+- juniper
 title: New Juniper Rack Mount Kit
 ---
 

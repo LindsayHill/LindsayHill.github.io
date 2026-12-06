@@ -6,7 +6,7 @@ title: 'Recruiters: Must Try Harder'
 categories:
 - Worklife
 tags:
-- Worklife
+- worklife
 ---
 
 Right now, it's an employee's market in the Bay Area. Technology firms are growing, and they're always trying to hire more people. So I regularly receive emails from recruiters. This is not to brag, it's just the way things are right now, based upon the economy, my background, my current location, and my age. I'm lucky.

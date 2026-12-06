@@ -6,8 +6,8 @@ title: TruView Live Application Monitoring
 categories:
 - NMS
 tags:
-- NMS
-- TruView
+- nms
+- truview
 ---
 
 Fluke Networks recently released [TruView Live](http://enterprise.netscout.com/apps/truview), a subscription-based service for monitoring internal & external applications. Tests can run from Fluke-managed cloud locations, your own systems, or from dedicated hardware appliances. I've been testing it out, and I like it so far.

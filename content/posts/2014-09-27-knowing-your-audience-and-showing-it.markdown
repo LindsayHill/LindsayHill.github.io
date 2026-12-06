@@ -6,9 +6,9 @@ title: Knowing Your Audience...and Showing It
 categories:
 - Opinion
 tags:
-- Brocade
-- NFD
-- Spirent
+- brocade
+- nfd
+- spirent
 ---
 
 We all know that you're supposed to "Know Your Audience." Doing so improves engagement, and avoids faux pas like "Suggested Tweets." But recently I realised that this doesn't have to be subtle. Drop hints early on in your presentation that you've taken the time to understand the audience - it can really lift the mood.

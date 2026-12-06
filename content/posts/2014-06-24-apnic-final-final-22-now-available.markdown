@@ -4,10 +4,10 @@ date: 2014-06-24 06:23:06+00:00
 slug: apnic-final-final-22-now-available
 title: APNIC - final 'final' /22 now available
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- APNIC
-- IPv6
+- apnic
+- ipv6
 ---
 
 [APNIC](https://www.apnic.net/) entered their "[final /8](https://archive.apnic.net/news-archives/2011/final-8/)" phase in April 2011. From that time, new and existing APNIC members could request a maximum of one IPv4 /22 prefix. Once you had requested your final /22, that was it. No more IPv4 addresses for you. Or was it?

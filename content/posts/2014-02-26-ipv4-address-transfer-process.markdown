@@ -4,10 +4,10 @@ date: 2014-02-26 05:43:55+00:00
 slug: ipv4-address-transfer-process
 title: IPv4 Address Transfer Process
 categories:
-- Routing &amp; Switching
+- Routing & Switching
 tags:
-- APNIC
-- IPv6
+- apnic
+- ipv6
 ---
 
 IPv4 exhaustion is a real issue for large parts of the world. IPv6 is the long-term solution, but it doesn’t solve today’s problems facing ISPs. Alternatives are needed - either CGN, or purchasing more IPv4 blocks on the open market. Recently I’ve been involved in the purchase & transfer process - here’s my notes on how it works within the APNIC region.

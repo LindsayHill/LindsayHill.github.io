@@ -6,7 +6,7 @@ title: IPv6 availability in New Zealand
 categories:
 - Blog
 tags:
-- IPv6
+- ipv6
 ---
 
 IPv6 has been around a fair while, and we're constantly encouraged to learn it and use it. I agree with the sentiment, but it's been hard for most users when few ISPs offer IPv6 for residential users. [Hurricane Electric](http://www.he.net/) offers a great free [IPv6 tunnel broker service](https://tunnelbroker.net), but that's impractical for most people. What they need is for their ISP to offer native IPv6, by default.
