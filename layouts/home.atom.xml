@@ -1,0 +1,15 @@
+{{- /* Atom at /feed/index.xml — mirrors jekyll-feed output, including its entry
+       <id> form (https://lkhill.com//slug, no trailing slash), so readers don't see duplicates. */ -}}
+{{- $base := site.BaseURL -}}
+{{- $fmt := "2006-01-02T15:04:05-07:00" -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}<feed xmlns="http://www.w3.org/2005/Atom"><generator uri="https://gohugo.io/">Hugo</generator><link href="{{ $base }}/feed/index.xml" rel="self" type="application/atom+xml" /><link href="{{ $base }}/" rel="alternate" type="text/html" /><updated>{{ now.UTC.Format $fmt | safeHTML }}</updated><id>{{ $base }}/feed/index.xml</id><title type="html">{{ site.Title }}</title><subtitle>{{ site.Params.description }}</subtitle>
+{{- range first 10 (partialCached "posts.html" "posts") -}}
+{{- $url := printf "%s%s" $base .RelPermalink -}}
+{{- $title := .Title | markdownify | plainify | htmlUnescape -}}
+<entry><title type="html">{{ $title }}</title><link href="{{ $url }}" rel="alternate" type="text/html" title="{{ $title }}" /><published>{{ .Date.UTC.Format $fmt | safeHTML }}</published><updated>{{ .Lastmod.UTC.Format $fmt | safeHTML }}</updated><id>{{ strings.TrimSuffix "/" $url }}</id><content type="html" xml:base="{{ $url }}">{{ printf "<![CDATA[%s]]>" (replace (trim (string .Content) " \n") "]]>" "]]&gt;") | safeHTML }}</content>
+{{- with .Params.author }}<author><name>{{ . }}</name></author>{{ end -}}
+{{- range .Params.categories }}<category term="{{ . }}" />{{ end -}}
+{{- range .Params.tags }}<category term="{{ . }}" />{{ end -}}
+<summary type="html">{{ printf "<![CDATA[%s]]>" (partial "excerpt.html" (dict "page" . "n" 100000)) | safeHTML }}</summary></entry>
+{{- end -}}
+</feed>

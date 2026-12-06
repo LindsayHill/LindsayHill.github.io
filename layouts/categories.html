@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="row listrecent">
+{{- range partial "term-groups.html" "categories" }}
+<div class="section-title col-md-12 mt-4">
+<h2 id="{{ partial "anchor.html" .name }}">Category <span class="text-capitalize">{{ .name | safeHTML }}</span></h2>
+</div>
+{{- range .pages }}
+{{ partial "postbox.html" . }}
+{{- end }}
+{{- end }}
+</div>
+{{ end }}

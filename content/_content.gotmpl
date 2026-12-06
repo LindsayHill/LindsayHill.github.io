@@ -1,0 +1,32 @@
+{{- /*
+  Recreates two Jekyll URL patterns that Hugo can't produce natively:
+    /pageN/  home page pagination (jekyll-paginate, paginate_path: /page:num/)
+    /YYYY/   year archives (jekyll-archives)
+  Pages are derived from the post filenames (YYYY-MM-DD-slug.markdown).
+*/ -}}
+{{- $perPage := site.Params.paginate -}}
+{{- $count := 0 -}}
+{{- $years := slice -}}
+{{- range os.ReadDir "content/posts" -}}
+  {{- if and (not .IsDir) (findRE `^\d{4}-\d{2}-\d{2}-` .Name) -}}
+    {{- $count = add $count 1 -}}
+    {{- $years = $years | append (substr .Name 0 4) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages := int (math.Ceil (div (float $count) $perPage)) -}}
+{{- range $n := seq 2 $pages -}}
+  {{- $.AddPage (dict
+      "path" (printf "page%d" $n)
+      "kind" "page"
+      "title" "Home"
+      "params" (dict "pagenum" $n)
+  ) -}}
+{{- end -}}
+{{- range $y := uniq $years -}}
+  {{- $.AddPage (dict
+      "path" $y
+      "kind" "page"
+      "title" $y
+      "params" (dict "year" (int $y))
+  ) -}}
+{{- end -}}

@@ -1,0 +1,66 @@
+baseURL = "https://lkhill.com/"
+locale = "en-us"
+title = "Lindsay Hill"
+timeZone = "UTC"
+summaryLength = 1
+enableRobotsTXT = false
+disableKinds = ["taxonomy"]
+
+[params]
+  description = "automation, networking, worklife"
+  logo = "assets/images/logo.jpg"
+  paginate = 12
+  [params.authors.lindsay]
+    name = "Lindsay"
+    display_name = "Lindsay"
+    gravatar = "fc3d5295f7b670886cdbabd7287d0b14"
+    web = "https://lkhill.com"
+
+# Keep the Jekyll URL structure
+[permalinks]
+  [permalinks.page]
+    posts = "/:slug/"
+  [permalinks.term]
+    categories = "/category/:slug/"
+    tags = "/tag/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# Feeds: RSS 2.0 at /feed.xml and Atom at /feed/index.xml (as jekyll-feed made it)
+[mediaTypes."application/atom+xml"]
+  suffixes = ["xml"]
+
+[outputFormats]
+  [outputFormats.rss]
+    baseName = "feed"
+  [outputFormats.atom]
+    mediaType = "application/atom+xml"
+    baseName = "index"
+    path = "feed"
+    isPlainText = false
+    rel = "alternate"
+
+[outputs]
+  home = ["html", "rss", "atom"]
+  section = ["html"]
+  term = ["html"]
+  page = ["html"]
+
+[sitemap]
+  changeFreq = ""
+  priority = -1
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.parser.attribute]
+      block = true
+      title = true
+  [markup.highlight]
+    lineNos = true
+    lineNumbersInTable = true
+    noClasses = false
+    guessSyntax = false

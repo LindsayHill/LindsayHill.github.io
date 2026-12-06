@@ -1,0 +1,3 @@
+{{- /* Pass link URLs through untouched (Go's template escaping would replace e.g. ftp:// links with #ZgotmplZ) */ -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /* no trailing newline */ -}}

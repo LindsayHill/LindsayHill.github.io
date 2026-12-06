@@ -1,0 +1,21 @@
+{{- with .Page.Params.series }}
+{{- $series := . }}
+{{- $items := slice }}
+{{- range (partialCached "posts.html" "posts").Reverse }}
+  {{- if eq .Params.series $series }}{{ $items = $items | append . }}{{ end }}
+{{- end }}
+{{- $idx := 0 }}
+{{- range $i, $p := $items }}{{ if eq $p $.Page }}{{ $idx = add $i 1 }}{{ end }}{{ end }}
+<div class="panel seriesNote">
+    <p>
+    This article is <strong>Part {{ $idx }}</strong> in a <strong>{{ len $items }}-Part</strong> Series.
+    </p>
+    <ul>
+    {{- range $i, $p := $items }}
+        <li>Part {{ add $i 1 }} -
+        {{ if eq $p $.Page }}This Article{{ else }}<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ end }}
+        </li>
+    {{- end }}
+    </ul>
+</div>
+{{- end }}

@@ -44,3 +44,8 @@ bower_components
 .jekyll-cache/
 .sass-cache/
 .vendor
+
+# Hugo
+/public/
+/resources/_gen/
+.hugo_build.lock

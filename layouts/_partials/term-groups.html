@@ -1,0 +1,18 @@
+{{- /* Arg: "categories" or "tags". Returns [{name, pages}] in Jekyll order, pages newest first. */ -}}
+{{- $key := . -}}
+{{- $posts := partialCached "posts.html" "posts" -}}
+{{- $names := slice -}}
+{{- range $posts.Reverse -}}
+  {{- range index .Params $key -}}
+    {{- if not (in $names .) }}{{ $names = $names | append . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range $name := $names -}}
+  {{- $pages := slice -}}
+  {{- range $posts -}}
+    {{- if in (index .Params $key) $name }}{{ $pages = $pages | append . }}{{ end -}}
+  {{- end -}}
+  {{- $out = $out | append (dict "name" $name "pages" $pages) -}}
+{{- end -}}
+{{- return $out -}}

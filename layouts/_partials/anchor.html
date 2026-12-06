@@ -1,0 +1,2 @@
+{{- /* Jekyll-style anchor for a category/tag name: spaces become dashes. Callers must not mark the result safe, so the template escapes it once. */ -}}
+{{- return (replaceRE " " "-" (htmlUnescape .)) -}}
