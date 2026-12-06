@@ -1,0 +1,3 @@
+{{- /* Highlight every fenced block; blocks without a language are treated as plain text,
+       so they still get line numbers as they did with Rouge. */ -}}
+{{- transform.Highlight .Inner (.Type | default "text") .Options -}}

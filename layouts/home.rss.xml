@@ -1,0 +1,31 @@
+{{- /* RSS 2.0 at /feed.xml — mirrors the old Jekyll feed.xml, including its
+       https://lkhill.com//slug/ link/guid form, so readers don't see duplicates. */ -}}
+{{- $base := site.BaseURL -}}
+{{- $now := now.UTC.Format "Mon, 02 Jan 2006 15:04:05 -0700" -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.Title }}</title>
+    <description>{{ site.Params.description }}</description>
+    <link>{{ $base }}/</link>
+    <atom:link href="{{ $base }}/feed.xml" rel="self" type="application/rss+xml"/>
+    <pubDate>{{ $now | safeHTML }}</pubDate>
+    <lastBuildDate>{{ $now | safeHTML }}</lastBuildDate>
+    <generator>Hugo</generator>
+    {{- range first 10 (partialCached "posts.html" "posts") }}
+      <item>
+        <title>{{ .Title }}</title>
+        <description>{{ transform.XMLEscape .Content | safeHTML }}</description>
+        <pubDate>{{ .Date.UTC.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+        <link>{{ $base }}{{ .RelPermalink }}</link>
+        <guid isPermaLink="true">{{ $base }}{{ .RelPermalink }}</guid>
+        {{- range .Params.tags }}
+        <category>{{ . }}</category>
+        {{- end }}
+        {{- range .Params.categories }}
+        <category>{{ . }}</category>
+        {{- end }}
+      </item>
+    {{- end }}
+  </channel>
+</rss>

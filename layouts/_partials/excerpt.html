@@ -1,0 +1,8 @@
+{{- /* Equivalent of Jekyll's  post.excerpt | strip_html | truncatewords: N  */ -}}
+{{- $n := .n -}}
+{{- with .page -}}
+{{- $text := .Summary | plainify | htmlUnescape -}}
+{{- with .Params.summary }}{{ $text = . | markdownify | plainify | htmlUnescape }}{{ end -}}
+{{- $words := split (trim (replaceRE `\s+` " " $text) " ") " " -}}
+{{- if gt (len $words) $n }}{{ delimit (first $n $words) " " }}...{{ else }}{{ delimit $words " " }}{{ end -}}
+{{- end -}}

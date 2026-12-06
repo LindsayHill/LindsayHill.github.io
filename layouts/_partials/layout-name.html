@@ -1,0 +1,9 @@
+{{- $l := "default" -}}
+{{- if eq .Section "posts" }}{{ $l = "post" -}}
+{{- else if .Params.year }}{{ $l = "year-archive" -}}
+{{- else if .Params.pagenum }}{{ $l = "default" -}}
+{{- else if eq .Kind "term" }}{{ $l = "archive" -}}
+{{- else if .Layout }}{{ $l = .Layout -}}
+{{- else if eq .Kind "page" }}{{ $l = "page" -}}
+{{- end -}}
+{{- return $l -}}

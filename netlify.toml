@@ -1,0 +1,10 @@
+[build]
+  command = "hugo --gc"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.171.1"
+  TZ = "UTC"
+
+[context.deploy-preview]
+  command = "hugo --gc --buildFuture -b $DEPLOY_PRIME_URL"

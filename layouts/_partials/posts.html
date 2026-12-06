@@ -1,0 +1,2 @@
+{{- /* All published posts, newest first */ -}}
+{{- return (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
